@@ -1,0 +1,12 @@
+name: persona5_chat
+description: Persona 5 style chat UI in Flutter
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+
+flutter:
+  uses-material-design: true
